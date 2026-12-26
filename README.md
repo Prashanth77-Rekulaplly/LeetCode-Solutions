@@ -54,6 +54,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Prashanth77-Rekulaplly/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0204-count-primes](https://github.com/Prashanth77-Rekulaplly/LeetCode-Solutions/tree/master/0204-count-primes) |
 ## Enumeration
 |  |
